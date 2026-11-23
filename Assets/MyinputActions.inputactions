@@ -3,14 +3,23 @@
     "name": "MyinputActions",
     "maps": [
         {
-            "name": "Move",
+            "name": "Player",
             "id": "921e77e2-33af-47ee-9249-aa0e126690df",
             "actions": [
                 {
-                    "name": "New action",
+                    "name": "Move",
                     "type": "Value",
                     "id": "86bb22c7-c372-448d-8132-ca8667c7c477",
                     "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "RS_horizontal",
+                    "type": "Value",
+                    "id": "51a6a23d-3750-4d83-8ab0-b63a433d9601",
+                    "expectedControlType": "Axis",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": true
@@ -20,11 +29,22 @@
                 {
                     "name": "",
                     "id": "37e5d141-5e65-46e1-b0c0-a8fa5aa3ce4a",
-                    "path": "<Gamepad>/leftStick/up",
+                    "path": "<Gamepad>/leftStick",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "New action",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "7af7b68d-8ba8-40c2-9441-93c1be1e3feb",
+                    "path": "<Gamepad>/rightStick/x",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "RS_horizontal",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
