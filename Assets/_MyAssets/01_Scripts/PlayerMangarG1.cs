@@ -26,6 +26,8 @@ public class PlayerManayerG1: MonoBehaviour
 
     private void FixedUpdate()
     {
+        Rigidbody rb = GetComponent<Rigidbody>();
+
         print(movePlayer.y);
     }
 

@@ -18,5 +18,5 @@ EditorBuildSettings:
     path: Assets/_MyAssets/00_Scenes/MiniGame3.unity
     guid: 58ad7606b2c182645959951ec615cc1c
   m_configObjects:
-    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 1e7a2a29ec0e0344789d80bdfc63ff11, type: 3}
   m_UseUCBPForAssetBundles: 0
