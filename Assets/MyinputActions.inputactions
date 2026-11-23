@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "name": "MyinputActions",
+    "maps": [
+        {
+            "name": "Move",
+            "id": "921e77e2-33af-47ee-9249-aa0e126690df",
+            "actions": [
+                {
+                    "name": "New action",
+                    "type": "Value",
+                    "id": "86bb22c7-c372-448d-8132-ca8667c7c477",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "37e5d141-5e65-46e1-b0c0-a8fa5aa3ce4a",
+                    "path": "<Gamepad>/leftStick/up",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "New action",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
